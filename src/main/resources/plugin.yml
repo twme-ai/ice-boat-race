@@ -1,0 +1,19 @@
+name: IceBoatRace
+version: ${project.version}
+main: io.github.twmeai.iceboatrace.IceBoatRacePlugin
+api-version: '1.21'
+author: twme-ai
+description: Ice boat racing minigame with jump pads, boosters, powerups, checkpoints, and localized MiniMessage UI.
+commands:
+  iceboatrace:
+    description: Main IceBoatRace command.
+    usage: /iceboatrace help
+    aliases:
+      - ibr
+permissions:
+  iceboatrace.play:
+    description: Allows joining and leaving races.
+    default: true
+  iceboatrace.admin:
+    description: Allows managing tracks and editor tools.
+    default: op

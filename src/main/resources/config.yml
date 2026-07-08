@@ -1,0 +1,17 @@
+settings:
+  default-locale: en_us
+  tick-interval: 2
+  countdown-seconds: 5
+  min-players: 1
+  max-players: 12
+  feature-cooldown-ticks: 20
+  powerup-cooldown-ticks: 80
+  checkpoint-radius: 4.0
+  jump-pad-radius: 2.5
+  booster-radius: 2.5
+  powerup-radius: 2.5
+  jump-pad-forward-velocity: 1.35
+  jump-pad-upward-velocity: 0.85
+  booster-velocity: 1.75
+  booster-upward-velocity: 0.05
+  shield-duration-ticks: 120
